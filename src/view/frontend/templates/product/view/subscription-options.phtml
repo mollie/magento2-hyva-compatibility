@@ -50,7 +50,7 @@ $showPriceInSubscriptionButton = method_exists($block, 'showPriceInSubscriptionB
             title="<?= $escaper->escapeHtmlAttr($option->getTitle()) ?>"
             form="product_addtocart_form"
         >
-            <?= $heroicons->shoppingCartHtml('border-current inline'); ?>
+            <?= /** @noEscape */ $heroicons->shoppingCartHtml('border-current inline', 24, 24, ['aria-hidden' => 'true']) ?>
             <span class="block whitespace-nowrap">
                 <?= $escaper->escapeHtml($option->getTitle()); ?>
 
